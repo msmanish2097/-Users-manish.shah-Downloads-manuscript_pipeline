@@ -1,0 +1,76 @@
+# Byte-compiled / optimization files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+eggs/
+parts/
+sdist/
+var/
+*.egg-info/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# envs
+env/
+venv/
+venv.bak/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# dotenv
+.env
+.env.*
+
+# Logs
+*.log
+
+# Data and outputs (large; remove if you want to push dataset/output too)
+data/
+output/
+sample_outputs/
+
+# Binary/model/index files
+*.pkl
+*.mp3
+*.wav
+*.flac
+
+# Python cache
+*.pyc

@@ -1,0 +1,139 @@
+{
+  "ocr": {
+    "pages": {
+      "page_1": {
+        "cer": 0.0,
+        "ref_chars": 164
+      },
+      "page_2": {
+        "cer": 0.0,
+        "ref_chars": 102
+      },
+      "page_3": {
+        "cer": 0.0,
+        "ref_chars": 104
+      },
+      "page_4": {
+        "cer": 0.0,
+        "ref_chars": 115
+      },
+      "page_5": {
+        "cer": 0.0,
+        "ref_chars": 110
+      }
+    },
+    "avg_cer": 0.0,
+    "num_pages": 5
+  },
+  "retrieval": {
+    "per_query": [
+      {
+        "query": "What is this manuscript about?",
+        "relevant_pages": [
+          "page_1"
+        ],
+        "retrieved_pages": [
+          "page_5",
+          "page_4",
+          "page_3",
+          "page_2",
+          "page_1"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0
+      },
+      {
+        "query": "What are the three doshas?",
+        "relevant_pages": [
+          "page_2"
+        ],
+        "retrieved_pages": [
+          "page_5",
+          "page_4",
+          "page_3",
+          "page_2",
+          "page_1"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0
+      },
+      {
+        "query": "What does the manuscript say about diet and food?",
+        "relevant_pages": [
+          "page_3"
+        ],
+        "retrieved_pages": [
+          "page_5",
+          "page_4",
+          "page_3",
+          "page_2",
+          "page_1"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0
+      },
+      {
+        "query": "What is the prescribed daily routine?",
+        "relevant_pages": [
+          "page_4"
+        ],
+        "retrieved_pages": [
+          "page_5",
+          "page_4",
+          "page_3",
+          "page_2",
+          "page_1"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0
+      },
+      {
+        "query": "What causes disease according to this manuscript?",
+        "relevant_pages": [
+          "page_5"
+        ],
+        "retrieved_pages": [
+          "page_5",
+          "page_4",
+          "page_3",
+          "page_2",
+          "page_1"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0
+      },
+      {
+        "query": "How can disease be cured?",
+        "relevant_pages": [
+          "page_5"
+        ],
+        "retrieved_pages": [
+          "page_5",
+          "page_4",
+          "page_3",
+          "page_2",
+          "page_1"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0
+      },
+      {
+        "query": "Explain the concept of Ayurveda as defined in the first section",
+        "relevant_pages": [
+          "page_1"
+        ],
+        "retrieved_pages": [
+          "page_5",
+          "page_4",
+          "page_3",
+          "page_2",
+          "page_1"
+        ],
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0
+      }
+    ],
+    "avg_precision_at_k": 0.2,
+    "avg_recall_at_k": 1.0
+  }
+}
